@@ -1,46 +1,45 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6c1&height=200&section=header&text=Welcome%20to%20Codusnee%20World&fontSize=50&animation=fadeIn&fontAlignY=38" width="100%" />
+<img src="./assets/header.png" width="95%" alt="header" /><br/>
+<img src="./assets/welcome.gif" height="170" alt="welcome" /> &nbsp; <img src="./assets/terminal.gif" width="300" alt="terminal" /><br/>
+<code>♡ system online — welcome_</code>
 </div>
-<br/>
-<table align="center">
-<tr>
-<td width="30%" valign="top">
 <div align="center">
-<img src="https://github.com/codusnee.png" width="150" style="border-radius: 50%;" />
-<br/><br/>
-<h3>🎀 Navigation</h3>
-<a href="https://github.com/codusnee?tab=repositories">
-<img src="https://img.shields.io/badge/📂_Repositories-FFB6C1?style=for-the-badge&logoColor=white" />
-</a>
-<br/>
-<a href="https://github.com/codusnee?tab=stars">
-<img src="https://img.shields.io/badge/⭐_Stars-FFB6C1?style=for-the-badge&logoColor=white" />
-</a>
-<br/><br/>
-<img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fcodusnee&count_bg=%23FF80BF&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Visitors&edge_flat=false"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Feeling-Hopeful-ff69b4?style=for-the-badge&logo=heart" />
+<img src="./assets/divider_ribbon.png" width="76%" alt="divider_ribbon" />
 </div>
-</td>
-<td width="70%" valign="top">
-<h3>✨ About Me</h3>
-<p>
-안녕하세요! <b>codusnee</b>의 공간입니다.<br/>
-이곳은 저의 코딩 기록과 취향을 모아둔 곳이에요. 
-</p>
-<br/>
-<h3>📊 GitHub Stats</h3>
-<img src="https://github-readme-stats.vercel.app/api?username=codusnee&show_icons=true&theme=pastel&hide_border=true&bg_color=fff0f5" />
-<br/><br/>
-<h3>📝 To-Do List</h3>
-<ul>
-<li>[x] 깃허브 프로필 꾸미기 (성공!)</li>
-<li>[ ] 알고리즘 문제 풀기</li>
-<li>[ ] 핀터레스트에서 귀여운 움짤 줍기</li>
-</ul>
-</td>
-</tr>
-</table>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6c1&height=100&section=footer" width="100%" />
+<h3><img src="./assets/icons/whoami.png" height="48" alt="icons/whoami" /><br/>01. whoami ♡</h3>
+</div>
+<div align="center">
+Hello! I'm Codusnee.<br/>
+<code>♡ status : creating something cute...</code>
+</div>
+<div align="center">
+<img src="./assets/divider_heart.png" width="76%" alt="divider_heart" />
+</div>
+<div align="center">
+<h3><img src="./assets/icons/inventory.png" height="48" alt="icons/inventory" /><br/>02. my inventory</h3>
+</div>
+<div align="center">
+<code>C++</code> <code>OpenGL</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Figma</code>
+</div>
+<div align="center">
+<img src="./assets/divider_moon.png" width="76%" alt="divider_moon" />
+</div>
+<div align="center">
+<h3><img src="./assets/icons/archive.png" height="48" alt="icons/archive" /><br/>03. project archive</h3>
+</div>
+<div align="center">
+<b>Living - Language</b><br/><code>Graduation Project</code>
+</div>
+<div align="center">
+<img src="./assets/divider_cloud.png" width="76%" alt="divider_cloud" />
+</div>
+<div align="center">
+<h3><img src="./assets/icons/activity.png" height="48" alt="icons/activity" /><br/>04. coding activity</h3>
+</div>
+<div align="center">
+<img src="./assets/coding.gif" width="190" alt="coding" /><br/><a href="https://github.com/codusnee#contribution-activity">View GitHub contributions ↗</a><br/><code>♡ growing a little every day</code>
+</div>
+<div align="center">
+<a href="https://github.com/codusnee?tab=stars"><img src="./assets/icons/likes.png" height="45" alt="icons/likes" /></a> &nbsp; <a href="https://github.com/codusnee?tab=repositories"><img src="./assets/icons/archive.png" height="45" alt="icons/archive" /></a><br/><img src="./assets/footer.png" width="95%" alt="footer" />
 </div>
